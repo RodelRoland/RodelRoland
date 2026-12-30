@@ -14,11 +14,11 @@ I build web and mobile applications for education and small businesses, mostly w
 
 ## Selected work
 
-- **GCSE English learning platform** (private client work, in development): React and TypeScript with a Django REST Framework API and PostgreSQL.
-- **Academic portfolio** (private client work): Django site with an owner dashboard and an automated test suite.
+- **[Kainos Education](https://kainos-education-staging.up.railway.app)** (client project, staging site, in development): GCSE English learning platform built with React, TypeScript, Django REST Framework and PostgreSQL. The code is private.
+- **[Academic portfolio for Dr. Futa Osumanu](https://futaosumanu.com)** (live client website): Django site with an owner dashboard and an automated test suite. The code is private.
 - **BrainUp** (prototype): offline-first revision app built with React Native and SQLite, with a React administrator website.
 - **SmartSteps** (in development): spelling and counting game for young children, built with Expo.
-- **TailorsMate** (prototype): PHP and MySQL system for customers, measurements and sewing orders.
+- **[TailorsMate](https://github.com/RodelRoland/tailormate)** (prototype): PHP and MySQL system for customers, measurements and sewing orders.
 
 ## Contact
 
